@@ -2,6 +2,8 @@ host: kubeops.dev
 paths:
   /auditor:
     repo: https://github.com/kubeops/auditor
+  /cattleset:
+    repo: https://github.com/kubeops/cattleset
   /cert-lister:
     repo: https://github.com/kubeops/cert-lister
   /cluster-connector:
